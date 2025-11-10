@@ -1,0 +1,12 @@
+{
+  "name": "pet-care-main",
+  "version": "1.0.0",
+  "description": "**PetCare** is a full-stack web application designed to streamline the process of booking veterinary appointments online. Built with the **MERN** stack (MongoDB, Express.js, React.js, Node.js), PetCare offers a user-friendly interface for pet owners and veterinary doctors to connect and manage appointments efficiently.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
